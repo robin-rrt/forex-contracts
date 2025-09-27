@@ -1,0 +1,6 @@
+[submodule "Forex/lib/forge-std"]
+	path = Forex/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "Forex/lib/openzeppelin-contracts"]
+	path = Forex/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts
